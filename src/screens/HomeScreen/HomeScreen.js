@@ -47,7 +47,9 @@ const HomeScreen = ({navigation}) => {
       <View style={styles.quickActions}>
         <Text style={styles.sectionTitle}>Partner Actions</Text>
         <View style={styles.actionRow}>
-          <TouchableOpacity style={styles.actionCard}>
+          <TouchableOpacity
+            style={styles.actionCard}
+            onPress={() => navigation.navigate(routes.JOB_REQUEST)}>
             <Text style={styles.actionEmoji}>✅</Text>
             <Text style={styles.actionLabel}>Accept Job</Text>
           </TouchableOpacity>
